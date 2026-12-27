@@ -1,8 +1,8 @@
 class Daypaw < Formula
   desc "Private activity log for your Mac, with a cat in the menu bar"
   homepage "https://github.com/m-scudder/daypaw"
-  url "https://github.com/m-scudder/daypaw/archive/refs/tags/v1.2.2.tar.gz"
-  sha256 "4f4929906d325d9f99f15812da0021b5ab3b6b1edacde470be1c43cb6d4882d1"
+  url "https://github.com/m-scudder/daypaw/archive/refs/tags/v1.3.0.tar.gz"
+  sha256 "379a4cdb6c7fd5fae3ebb8e839b6a44e70803681a6be95ed9e7a092d1a3bf728"
   license "MIT"
 
   depends_on :macos
